@@ -1918,3 +1918,12 @@ a.ogp-card:hover .ogp-card-title {
         transform: none !important;
     }
 }
+
+/* 記事サブタイトル (.. subtitle:: ディレクティブ) */
+.main-content p.article-subtitle {
+    margin: -1rem 0 1.5rem 0;
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--text-muted, #666);
+    line-height: 1.4;
+}

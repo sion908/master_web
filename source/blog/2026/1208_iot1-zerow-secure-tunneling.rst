@@ -1,5 +1,7 @@
-Raspberry Pi Zero WにAWS IoT Secure Tunnelingで入る vol.1 armv6のlocalproxyビルド編
-===================================================================================
+Raspberry Pi Zero WにAWS IoT Secure Tunnelingで入る
+===================================================
+
+.. subtitle:: vol.1 armv6のlocalproxyビルド編
 
 .. post:: 2026-12-08
    :tags: AWS, IoT, 個人開発, 運用

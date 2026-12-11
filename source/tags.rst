@@ -40,6 +40,9 @@
                 <a href="blog/tag/プラグイン.html" class="postcard-tag tag-sm">プラグイン</a>
                 <a href="blog/tag/ローカルllm.html" class="postcard-tag tag-sm">ローカルLLM</a>
                 <a href="blog/tag/rag.html" class="postcard-tag tag-sm">RAG</a>
+                <a href="blog/tag/dns.html" class="postcard-tag tag-sm">DNS</a>
+                <a href="blog/tag/メール.html" class="postcard-tag tag-sm">メール</a>
+                <a href="blog/tag/セキュリティ.html" class="postcard-tag tag-sm">セキュリティ</a>
             </div>
 
             <h3><i class="fas fa-globe"></i> ドメイン</h3>

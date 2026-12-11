@@ -24,6 +24,7 @@ extensions = [
     'sphinx_sitemap',
     'lazy_images',
     'article_blocks',
+    'subtitle_directive',
 ]
 
 templates_path = ['_templates']
