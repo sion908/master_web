@@ -12,11 +12,11 @@ Raspberry Pi Zero WをAWS IoTで運用するのは割に合うか
 .. meta::
    :description: Raspberry Pi Zero WをAWS IoTで遠隔運用した3日間の計測と請求額をまとめた。メモリ約11MB、CPU0.1%未満、費用の大半はSecure Tunneling。Tailscaleとの使い分けも考える。
 
-Pi Zero W 1台を自宅で動かすためにAWS IoTを使うのは、割に合うのか。vol.1から3で作った構成を12月4日から7日まで動かして、負荷、通信量、費用、障害のときの挙動を調べた。負荷と通信量は60秒間の計測値で、長期の連続運転の結果ではない。
+Pi Zero W 1台を自宅で動かすためにAWS IoTを使うのは、割に合うのか。vol.1〜3で作った構成を12月4日から7日まで動かして、負荷、通信量、費用、障害のときの挙動を調べた。負荷と通信量は60秒間の計測値で、長期の連続運転の結果ではない。
 
 先に自分の結論を書く。1台を常時SSHで入れればよいだけなら、AWS IoTは過剰で、Tailscaleのほうが簡単だと思う。一方で、更新の配布と状態の管理、更新に失敗したときの自動復旧まで必要なら、AWS IoTには手で作るより楽になる部分がある。ただし今回は、armv6で公式クライアントが使えず、通信の部分を自作したので、その手間も費用に入れて考えるべきだ。
 
-シリーズ全体は、 :doc:`vol.1 </blog/2026/1205_iot-zerow-secure-tunneling>` (Secure Tunneling)、 :doc:`vol.2 </blog/2026/1207_iot-zerow-jobs-self-update>` (Jobs)、 :doc:`vol.3 </blog/2026/1207_iot-zerow-shadow-commands>` (ShadowとCommands)と続いてきた。今回が最終回になる。
+シリーズ全体は、 :doc:`vol.1 </blog/2026/1208_iot1-zerow-secure-tunneling>` (Secure Tunneling)、 :doc:`vol.2 </blog/2026/1209_iot-zerow-jobs-self-update>` (Jobs)、 :doc:`vol.3 </blog/2026/1210_iot-zerow-shadow-commands>` (ShadowとCommands)と続いてきた。今回が最終回になる。
 
 
 構成と計測の条件
