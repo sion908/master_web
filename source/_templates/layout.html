@@ -3,6 +3,17 @@
 {% block extrahead %}
     {{ super() }}
 
+    <!-- Google Analytics (GA4) -->
+    {% if google_analytics_id %}
+    <script async src="https://www.googletagmanager.com/gtag/js?id={{ google_analytics_id }}"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', '{{ google_analytics_id }}');
+    </script>
+    {% endif %}
+
     <!-- Meta description for auto-generated pages -->
     {% if pagename == 'blog/archive' %}
     <meta name="description" content="Sion908 Blogの全記事アーカイブ。Python、AWS、Docker、Web開発などの技術記事を時系列で一覧できます。">
