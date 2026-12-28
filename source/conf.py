@@ -6,6 +6,8 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
+import os
+
 project = 'sion908 lab'
 copyright = '2026, sion908 lab'
 author = 'sion908'
@@ -39,6 +41,12 @@ html_theme = 'default'
 html_title = 'sion908 lab Blog'
 html_static_path = ['_static']
 html_extra_path = ['_extra']
+# Google Analytics (GA4): GitHub Actions(本番デプロイ)のビルド時のみ有効。
+# ローカルビルドでは計測しない。ローカルで確認したい場合は GA_ENABLE=1 を付ける。
+_ga_enabled = os.environ.get('GITHUB_ACTIONS') == 'true' or os.environ.get('GA_ENABLE') == '1'
+html_context = {
+    'google_analytics_id': 'G-QVV2D2DZZD' if _ga_enabled else '',
+}
 
 # SphinxデフォルトUI要素の除去（AdSense対策: ブログらしさを出す）
 html_show_sourcelink = False  # 「ソースコードを表示」リンクを非表示
