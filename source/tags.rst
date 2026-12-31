@@ -22,6 +22,7 @@
                 <a href="blog/tag/sqlspec.html" class="postcard-tag tag-md">sqlspec</a>
                 <a href="blog/tag/ai.html" class="postcard-tag tag-md">AI</a>
                 <a href="blog/tag/kiro.html" class="postcard-tag tag-sm">Kiro</a>
+                <a href="blog/tag/db.html" class="postcard-tag tag-sm">DB</a>
                 <a href="blog/tag/iot.html" class="postcard-tag tag-sm">IoT</a>
                 <a href="blog/tag/htmx.html" class="postcard-tag tag-sm">HTMX</a>
                 <a href="blog/tag/gas.html" class="postcard-tag tag-sm">GAS</a>

@@ -1,0 +1,8 @@
+node_modules/
+cdk.out/
+cdk.context.json
+outputs.json
+deploy*.log
+
+# ルートの lib/ 除外を、CDKスタック(lib/)だけ解除
+!lib/

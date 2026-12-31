@@ -1,0 +1,14 @@
+load start 19:03:20
+19:03:21 load=InProgress acu=0.1
+19:04:21 load=InProgress acu=2.0
+19:05:22 load=InProgress acu=2.708955223880597
+19:06:23 load=InProgress acu=4.0
+19:07:24 load=InProgress acu=4.0
+19:08:25 load=Success acu=4.0
+19:09:26 load=Success acu=4.0
+19:10:27 load=Success acu=4.0
+19:11:28 load=Success acu=2.3583333333333334
+19:12:29 load=Success acu=2.0166666666666666
+19:13:30 load=Success acu=2.0083333333333333
+19:14:32 load=Success acu=1.3962264150943395
+19:15:33 load=Success acu=0.0
